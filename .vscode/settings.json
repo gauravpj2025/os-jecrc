@@ -1,0 +1,15 @@
+{
+    "files.associations": {
+        "iostream": "cpp",
+        "vector": "cpp",
+        "ostream": "cpp",
+        "utility": "cpp",
+        "exception": "cpp",
+        "memory": "cpp",
+        "tuple": "cpp",
+        "xstring": "cpp",
+        "ios": "cpp",
+        "iomanip": "cpp",
+        "queue": "cpp"
+    }
+}
